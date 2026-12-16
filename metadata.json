@@ -1,0 +1,8 @@
+{
+  "name": "EMI Smart Calculator",
+  "description": "A responsive financial utility for estimating monthly EMI, total interest payable, and total repayment in Indian Rupees using the reducing-balance method.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
